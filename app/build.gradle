@@ -11,6 +11,12 @@ android {
         minSdk 23
         targetSdk 35
         versionCode 1
-        versionName "1.0"
+        versionName "1.0.0"
+    }
+}
+
+android.applicationVariants.configureEach { variant ->
+    variant.outputs.configureEach {
+        outputFileName = "RailCarSealGenerator-v${variant.versionName}-${variant.name}.apk"
     }
 }
